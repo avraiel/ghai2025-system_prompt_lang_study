@@ -4,3 +4,5 @@ This repository contains all code used during the Global Hyperscale AI Camp 2025
 Project Notes:
 Data was gathered from Chang Woo Choi's Jeju Tour Tool-Calling Dataset (Pusan National University) on HuggingFace.
 Experiments were done on Google Colab with models accessed either via OpenAI API and HuggingFace.
+
+You may view the deck used in the final presentation at this [link](https://canva.link/gab-promptlanguage-ghaic2025) or by viewing the PDF in the repository.
